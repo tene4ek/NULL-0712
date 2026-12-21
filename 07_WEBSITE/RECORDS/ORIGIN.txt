@@ -1,0 +1,20 @@
+NULL_0712 // CARTOGRAPHIC REFERENCE
+
+MAP GRID: 5 x 5
+
+       A    B    C    D    E
+
+  1    .    .    .    .    .
+  2    .    .    .    .    .
+  3    .    .    X    .    .
+  4    .    .    .    .    .
+  5    .    .    .    .    .
+
+ORIGIN: C3
+
+THE CENTER IS NOT THE DESTINATION.
+
+A COORDINATE IS NOT A PLACE
+UNTIL YOU KNOW HOW TO READ IT.
+
+END.

@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NULL_0712 // TERMINAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>FINAL ACCESS TERMINAL</h1>
+        <p>ENTER THE RECOVERED DATE</p>
+
+        <input id="key" type="text" placeholder="DD.MM.YY">
+        <button onclick="verify()">VERIFY</button>
+
+        <p id="result"></p>
+
+        <script>
+            function verify() {
+                const key = document.getElementById("key").value.trim();
+                const result = document.getElementById("result");
+
+                if (key === "07.12.26") {
+                    result.innerHTML =
+    "ACCESS GRANTED<br><br>" +
+    "INVESTIGATION COMPLETE.<br><br>" +
+    "<a href='LAST_TRANSMISSION.txt' target='_blank'>" +
+    "OPEN LAST TRANSMISSION</a>";
+                } else {
+                    result.textContent = "ACCESS DENIED // INVALID KEY";
+                }
+            }
+        </script>
+    </main>
+</body>
+</html>

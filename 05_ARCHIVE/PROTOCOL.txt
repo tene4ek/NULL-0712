@@ -1,0 +1,17 @@
+﻿NULL 0712
+INTERNAL VERIFICATION PROTOCOL
+
+The original signal was recorded on 07.12.
+
+A valid witness record must satisfy BOTH conditions:
+
+1. DATE must equal 07.12.
+2. SIGNAL must equal GOLD.
+
+A record violating either condition is INVALID.
+
+Do not modify the original records.
+
+The invalid record contains the next clue.
+
+END OF PROTOCOL.

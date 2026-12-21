@@ -1,0 +1,13 @@
+﻿NULL 0712 // MAP ANALYSIS
+
+The map is incomplete.
+
+One direction is not like the others.
+
+The center is not the answer.
+Look at the only marked direction.
+
+A location can be hidden
+inside something that looks ordinary.
+
+END.

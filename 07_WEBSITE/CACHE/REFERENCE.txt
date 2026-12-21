@@ -1,0 +1,24 @@
+
+NULL_0712 // REFERENCE ARCHIVE
+
+DATA FORMAT: HEXADECIMAL
+
+Each pair represents one byte.
+Each byte may represent an ASCII character.
+
+EXAMPLES:
+
+30 = 0
+31 = 1
+32 = 2
+34 = 4
+45 = E
+4E = N
+55 = U
+4C = L
+5F = _
+
+Do not translate the numbers.
+Convert them.
+
+END OF REFERENCE.
